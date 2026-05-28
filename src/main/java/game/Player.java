@@ -273,9 +273,6 @@ public class Player extends GameObject{
             return;
         }
         lives--;
-        if (lives <= 0) {
-            deactivate();
-        }
     }
 
     /**
