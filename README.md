@@ -1,5 +1,3 @@
-# SWEN20003 Semester 1, 2026
-# Project 2b
 # Shadow Aliens
 
 ## Running Instructions
